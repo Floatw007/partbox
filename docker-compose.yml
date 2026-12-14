@@ -1,0 +1,13 @@
+services:
+  partbox:
+    build: .
+    container_name: partbox
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      # 首次启动时的初始管理员密码（启动后也可在网页端「系统设置」修改）
+      - ADMIN_PASSWORD=ChangeMe_2026!
+      - TZ=Asia/Shanghai

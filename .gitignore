@@ -1,0 +1,38 @@
+# Dependencies & Virtual Environments
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+.venv/
+venv/
+
+# Python cache & test artifacts
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Persistent SQLite database & runtime data
+data/*.db
+data/*.db-shm
+data/*.db-wal
+*.sqlite3
+*.db
+
+# Secrets, keys & environment configs
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+hosts.yml
+
+# Logs, temp & OS/IDE files
+work/
+out/
+tmp/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
